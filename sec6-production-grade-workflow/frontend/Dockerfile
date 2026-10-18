@@ -1,4 +1,3 @@
-#FROM node:16-alpine AS builder
 FROM node:lts-alpine AS builder
 WORKDIR '/app'
 COPY package.json .

@@ -1,0 +1,52 @@
+/Temp-Scripts/*
+/Org-Project*/*
+/Sensitive/*
+/Work/*
+/Work-*/*
+/Sql-Queries-Office/*
+/Sql-Queries-Work/*
+/Sql-Queries-Personal/*
+/Sql-Queries-Private/*
+/Sql-Queries-Volatile/*
+/Volatile/*
+/Private/*
+/Private/Private.ssmssqlproj
+/Sensitive/Sensitive.ssmssqlproj
+/Volatile/Volatile.ssmssqlproj
+/Work/Work.ssmssqlproj
+/SQLMonitor/dist/
+/SQLMonitor/dist/*
+/SQLMonitor/build/
+/SQLMonitor/build/*
+/SQLMonitor/*.spec
+/temp-output-*
+/temp-log-*
+*.pyc
+*__pycache__*
+__pycache__/
+Untitled*.ipynb
+.DS_Store
+AWSCLIV2.pkg
+*/.augment/*
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
