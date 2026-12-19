@@ -2,6 +2,17 @@
 
 All scripts in this repository are practice files creating during my learning of Docker.
 
+# Get all running containers with context, container details, networks attached
+
+```bash
+{
+  printf "CONTEXT\tID\tNAMES\tIMAGE\tSTATUS\tNETWORKS\n"
+  for ctx in $(docker context ls -q); do
+    docker --context "$ctx" ps -a --format "$ctx\t{{.ID}}\t{{.Names}}\t{{.Image}}\t{{.Status}}\t{{.Networks}}"
+  done
+} | column -t -s $'\t'
+```
+
 # Cleanup docker system
 ```bash
 docker system prune
