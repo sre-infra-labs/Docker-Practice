@@ -76,4 +76,23 @@ docker run --name redis imajaydwivedi/redis
 docker commit -c 'CMD ["redis-server"]' <container_id>
 ```
 
+# Software help inside docker
+
+```bash
+# if systemd is missing inside docker, then start apache httpd service
+httpd -k start
+
+# check if http port is up
+ss -tulnp | grep :80
+curl -sS http://localhost/
+
+# check website on browser
+dnf install -y lynx
+lynx http://localhost/
+
+# Tunnel website to client host on localhost:8080
+ssh -i ~/.ssh/floci-ssh-key.pem -L 8080:localhost:80 root@172.31.0.11
+```
+
+
 
